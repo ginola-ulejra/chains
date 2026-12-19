@@ -16,7 +16,7 @@
   "explorers": [
     {
       "name": "Ulejra Network Explorer",
-      "url": "https://explorer-new.ulejra.org",
+      "url": "https://explorer.ulejra.org",
       "standard": "EIP3091"
     }
   ]
